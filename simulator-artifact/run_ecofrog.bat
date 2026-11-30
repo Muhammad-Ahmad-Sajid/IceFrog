@@ -1,0 +1,6 @@
+mkdir eco2x_l0 eco2x_l0.1 eco2x_l0.3 eco2x_l1 eco2x_l3
+python simulator.py --policy=simple_icefrog --batch_fixed=True --workload=workloads-2.0/ --GPUSharing=True --lambda_e=0 --yaml=config/macro/fairness-1.yaml --output=eco2x_l0 --min-nodes=12 --interval=300 --num-gpus=4 > eco2x_l0\log.txt 2>&1
+python simulator.py --policy=simple_icefrog --batch_fixed=True --workload=workloads-2.0/ --GPUSharing=True --lambda_e=0.1 --yaml=config/macro/fairness-1.yaml --output=eco2x_l0.1 --min-nodes=12 --interval=300 --num-gpus=4 > eco2x_l0.1\log.txt 2>&1
+python simulator.py --policy=simple_icefrog --batch_fixed=True --workload=workloads-2.0/ --GPUSharing=True --lambda_e=0.3 --yaml=config/macro/fairness-1.yaml --output=eco2x_l0.3 --min-nodes=12 --interval=300 --num-gpus=4 > eco2x_l0.3\log.txt 2>&1
+python simulator.py --policy=simple_icefrog --batch_fixed=True --workload=workloads-2.0/ --GPUSharing=True --lambda_e=1 --yaml=config/macro/fairness-1.yaml --output=eco2x_l1 --min-nodes=12 --interval=300 --num-gpus=4 > eco2x_l1\log.txt 2>&1
+python simulator.py --policy=simple_icefrog --batch_fixed=True --workload=workloads-2.0/ --GPUSharing=True --lambda_e=3 --yaml=config/macro/fairness-1.yaml --output=eco2x_l3 --min-nodes=12 --interval=300 --num-gpus=4 > eco2x_l3\log.txt 2>&1

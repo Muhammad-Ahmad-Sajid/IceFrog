@@ -1,0 +1,43 @@
+solo ('resnet18', 128, 0) 3038.7 img/s 67.5 W 98.6 % util
+solo ('resnet18', 128, 3) 4333.3 img/s 69.7 W 98.5 % util
+solo ('resnet18', 128, 6) 6077.6 img/s 71.3 W 98.3 % util
+solo ('resnet18', 256, 0) 3036.9 img/s 68.3 W 99.0 % util
+solo ('resnet18', 256, 3) 4452.4 img/s 70.4 W 99.0 % util
+solo ('resnet18', 256, 6) 6378.8 img/s 71.2 W 98.8 % util
+solo ('mobilenet_v2', 128, 0) 5221.5 img/s 57.3 W 80.4 % util
+solo ('mobilenet_v2', 128, 8) 8211.8 img/s 56.1 W 78.9 % util
+solo ('mobilenet_v2', 128, 14) 12288.4 img/s 57.5 W 89.7 % util
+solo ('mobilenet_v2', 256, 0) 6151.3 img/s 65.0 W 95.9 % util
+solo ('mobilenet_v2', 256, 8) 10951.7 img/s 66.0 W 95.3 % util
+solo ('mobilenet_v2', 256, 14) 14149.9 img/s 64.0 W 96.3 % util
+pair ('resnet18', 128, 6) + ('mobilenet_v2', 256, 8): each keeps 0.48 / 0.47 of solo speed, 72.1 W
+pair ('resnet18', 256, 0) + ('mobilenet_v2', 256, 8): each keeps 0.48 / 0.46 of solo speed, 70.7 W
+pair ('resnet18', 256, 0) + ('mobilenet_v2', 128, 8): each keeps 0.54 / 0.46 of solo speed, 69.2 W
+pair ('resnet18', 128, 0) + ('mobilenet_v2', 256, 14): each keeps 0.45 / 0.44 of solo speed, 68.1 W
+pair ('mobilenet_v2', 256, 14) + ('mobilenet_v2', 256, 14): each keeps 0.45 / 0.45 of solo speed, 66.8 W
+pair ('mobilenet_v2', 128, 8) + ('mobilenet_v2', 128, 8): each keeps 0.54 / 0.55 of solo speed, 65.7 W
+pair ('resnet18', 256, 3) + ('resnet18', 256, 3): each keeps 0.42 / 0.42 of solo speed, 67.4 W
+pair ('resnet18', 128, 0) + ('resnet18', 128, 3): each keeps 0.43 / 0.42 of solo speed, 66.4 W
+pair ('resnet18', 128, 3) + ('mobilenet_v2', 128, 8): each keeps 0.51 / 0.46 of solo speed, 64.7 W
+pair ('resnet18', 128, 0) + ('mobilenet_v2', 128, 14): each keeps 0.49 / 0.43 of solo speed, 66.1 W
+pair ('mobilenet_v2', 128, 0) + ('mobilenet_v2', 128, 0): each keeps 0.53 / 0.53 of solo speed, 67.2 W
+pair ('mobilenet_v2', 128, 8) + ('mobilenet_v2', 256, 8): each keeps 0.47 / 0.52 of solo speed, 67.3 W
+pair ('resnet18', 256, 6) + ('mobilenet_v2', 256, 0): each keeps 0.81 / 0.84 of solo speed, 65.2 W
+pair ('mobilenet_v2', 256, 8) + ('mobilenet_v2', 256, 14): each keeps 0.47 / 0.47 of solo speed, 65.8 W
+pair ('resnet18', 128, 3) + ('resnet18', 256, 0): each keeps 0.42 / 0.43 of solo speed, 65.8 W
+pair ('resnet18', 256, 3) + ('mobilenet_v2', 128, 0): each keeps 0.82 / 0.84 of solo speed, 63.4 W
+pair ('resnet18', 128, 0) + ('resnet18', 128, 6): each keeps 0.42 / 0.42 of solo speed, 63.2 W
+pair ('resnet18', 128, 6) + ('resnet18', 256, 0): each keeps 0.41 / 0.42 of solo speed, 63.2 W
+pair ('resnet18', 128, 0) + ('mobilenet_v2', 128, 8): each keeps 0.52 / 0.47 of solo speed, 65.0 W
+pair ('resnet18', 128, 0) + ('mobilenet_v2', 256, 8): each keeps 0.46 / 0.45 of solo speed, 65.8 W
+pair ('resnet18', 128, 3) + ('resnet18', 256, 3): each keeps 0.42 / 0.43 of solo speed, 64.7 W
+pair ('resnet18', 256, 6) + ('mobilenet_v2', 128, 8): each keeps 0.51 / 0.46 of solo speed, 62.7 W
+pair ('resnet18', 128, 6) + ('mobilenet_v2', 256, 14): each keeps 0.43 / 0.42 of solo speed, 62.5 W
+pair ('resnet18', 256, 0) + ('mobilenet_v2', 256, 14): each keeps 0.45 / 0.42 of solo speed, 65.0 W
+pair ('resnet18', 256, 3) + ('mobilenet_v2', 256, 0): each keeps 0.81 / 0.83 of solo speed, 63.3 W
+pair ('resnet18', 128, 6) + ('resnet18', 256, 3): each keeps 0.41 / 0.42 of solo speed, 62.2 W
+pair ('resnet18', 128, 6) + ('mobilenet_v2', 128, 14): each keeps 0.47 / 0.41 of solo speed, 60.8 W
+pair ('mobilenet_v2', 256, 0) + ('mobilenet_v2', 256, 0): each keeps 0.45 / 0.45 of solo speed, 68.5 W
+pair ('resnet18', 128, 3) + ('resnet18', 128, 3): each keeps 0.42 / 0.42 of solo speed, 65.4 W
+pair ('resnet18', 128, 6) + ('resnet18', 256, 6): each keeps 0.41 / 0.42 of solo speed, 62.5 W
+saved results/pairs.csv

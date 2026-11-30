@@ -1,0 +1,4 @@
+mkdir out_lucid out_optimus_fo out_pollux_fo
+python simulator.py --policy=lucid --GPUSharing=True --workload=workloads-1.0/ --yaml=config/macro/fairness-1.yaml --output=out_lucid --min-nodes=12 --interval=30 --num-gpus=4 > out_lucid\log.txt 2>&1
+python simulator.py --policy=optimus --freeze=FreezeOut --GPUSharing=False --workload=workloads-1.0/ --yaml=config/macro/fairness-1.yaml --output=out_optimus_fo --min-nodes=12 --interval=120 --num-gpus=4 > out_optimus_fo\log.txt 2>&1
+python simulator.py --policy=simple_pollux --freeze=FreezeOut --GPUSharing=False --workload=workloads-1.0/ --yaml=config/macro/fairness-1.yaml --output=out_pollux_fo --min-nodes=12 --interval=120 --num-gpus=4 > out_pollux_fo\log.txt 2>&1

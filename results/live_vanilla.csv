@@ -1,0 +1,4 @@
+epoch,mode,frozen_units,psi,progress,epoch_time_s,train_time_s,test_acc,lr,watts,energy_kj
+1,vanilla,0,1.0,1.0,52.56,52.6,0.4814,0.1,32.0,1.68
+2,vanilla,0,1.0,2.0,17.46,70.0,0.6791,0.09505,71.8,2.93
+3,vanilla,0,1.0,3.0,17.83,87.9,0.7948,0.08117,66.8,4.13

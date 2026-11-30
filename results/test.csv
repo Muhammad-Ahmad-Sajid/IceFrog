@@ -1,0 +1,2 @@
+epoch,frozen_units,epoch_time_s,train_time_s,test_acc,lr
+1,0,70.3,70.3,0.5735,0.1

@@ -1,0 +1,36 @@
+﻿# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+build/
+dist/
+
+# Datasets & large archives (>100MB)
+data/
+*.tar.gz
+*.zip
+*.tar
+
+# Node / Frontend dependencies & build outputs
+node_modules/
+**/node_modules/
+**/dist/
+.env
+.env.local
+npm-debug.log*
+yarn-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

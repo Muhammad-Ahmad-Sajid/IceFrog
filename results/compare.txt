@@ -1,0 +1,9 @@
+results\fixed50.csv                final 0.9305   0.92:  6.9 min     --     0.93:  8.6 min     --     0.94:     --          
+results\fixed50_psi.csv            final 0.9357   0.92:  7.4 min     --     0.93:  8.4 min     --     0.94:     --          
+results\test.csv                   final 0.5735   0.92:     --             0.93:     --             0.94:     --          
+results\tuner.csv                  final 0.9241   0.92:  8.5 min     --     0.93:     --             0.94:     --          
+results\tuner_after20.csv          final 0.9352   0.92:  7.5 min  31.0 kJ   0.93:  8.7 min  36.0 kJ   0.94:     --          
+results\tuner_after20_s1.csv       final 0.9387   0.92:  7.6 min  30.8 kJ   0.93:  8.4 min  34.0 kJ   0.94:     --          
+results\tuner_codepsi.csv          final 0.9270   0.92:  8.0 min  33.1 kJ   0.93:     --             0.94:     --          
+results\vanilla.csv                final 0.9393   0.92:  8.1 min  33.4 kJ   0.93:  9.2 min  38.2 kJ   0.94:     --          
+results\vanilla_s1.csv             final 0.9401   0.92:  8.8 min  32.3 kJ   0.93:  9.4 min  34.6 kJ   0.94: 11.9 min  45.0 kJ
