@@ -115,7 +115,7 @@ icefrog/
 ├── pair.py                # runs jobs alone and in pairs → results/pairs2.csv
 ├── fit_slowdown.py        # fits and cross-validates sharing-slowdown predictors
 ├── compare.py             # time and energy to 92 / 93 / 94% accuracy
-├── results/               # CSV logs and plots
+├── results/               # Raw CSV results (profiles, training runs, pairs2.csv, slowdown_eval.csv, cluster_summary.csv) and plots
 ├── simulator-artifact/    # authors' simulator (download separately)
 │   ├── fix_numpy.py           # NumPy 2 compatibility
 │   ├── novelty2_patch.py      # --truth, --belief, --fix_partner
@@ -270,9 +270,9 @@ The browser opens at **http://localhost:8000**:
 
 <div align="center">
 
-**Group 5**
+**Group 5** — Faculty of Computer Science and Engineering, GIKI, Topi, Swabi
 
-Mohsin Saeed · Zawar Fahim · Hamza Sami · Asad Akmal · Ahmad Sajid
+Mohsin Saeed (2024307) · Zawar Fahim (2024494) · Hamza Sami (2024212) · Asad Akmal (2024355) · Ahmad Sajid (2024338)
 
 </div>
 
