@@ -758,62 +758,13 @@ body.nogl .nogl-hide{display:none!important}
   </div>
 </section>
 
-<!-- ==================== 10 PAPER VS RELEASED CODE ==================== -->
-<section class="slide s-dark" data-id="code" data-tx="torn" data-who="Ahmad Sajid">
-  <div class="bgword" style="right:-30px;bottom:-35px">AUDIT</div>
-  <div class="hdr z">
-    <div class="hdr-left">
-      <div class="rise"><span class="tag fill">09 · Code &amp; Hardware Audit</span></div>
-      <h2 class="hx h2 rise" style="--d:.08s">Paper vs. <span class="lime">released code</span> &amp; lessons.</h2>
-      <p class="lede rise" style="--d:.16s;max-width:54em">Reading the Zenodo simulator line-by-line exposed five material differences from the published paper, plus practical GPU pitfalls we fixed cleanly behind opt-in CLI flags.</p>
-    </div>
-  </div>
-
-  <div class="audits z" id="aud_grid">
-    <div class="aud act" style="--d:.16s">
-      <span class="no">01</span>
-      <h3>ILP Objective Mismatch</h3>
-      <p>Paper Eq. 18 maximizes the worst-off job's IceShare (max-min fairness). Released code instead minimizes a Pollux-style sum <code>∑ 1/IceShare</code> across jobs.</p>
-      <span class="tag">Simulator Core</span>
-    </div>
-
-    <div class="aud" style="--d:.24s">
-      <span class="no">02</span>
-      <h3>Two ψ Definitions</h3>
-      <p>Paper defines <code>ψ = A/(F+A)</code>, but released code computes <code>1 − F/A</code> (which can turn negative). We implemented <b>both</b> selectable via <code>--psi_mode</code>.</p>
-      <span class="tag fill">Both Implemented</span>
-    </div>
-
-    <div class="aud" style="--d:.32s">
-      <span class="no">03</span>
-      <h3>Hard-Coded Sharing Rule</h3>
-      <p>Code only pairs jobs with solo util <code>≤ 55%</code> and simulates sharing decay as <code>(120 − u_A − u_B)/20</code>—rather than the paper's constant <code>0.9</code>.</p>
-      <span class="tag">IceShare Logic</span>
-    </div>
-
-    <div class="aud" style="--d:.40s">
-      <span class="no">04</span>
-      <h3>Partner-Lookup Bug</h3>
-      <p>In the simulator's sharing calculation, a job accidentally compares its allocation against <b>itself</b> instead of its co-located partner. Fixed via <code>--fix_partner</code>.</p>
-      <span class="tag fill">Patched (Opt-In)</span>
-    </div>
-
-    <div class="aud" style="--d:.48s">
-      <span class="no">05</span>
-      <h3>Artifact &amp; GPU Gotchas</h3>
-      <p>NumPy 2 breaks deprecated <code>np.int/float/bool</code> (<code>fix_numpy.py</code>); FreezeOut profile file is missing; on RTX 4050, <code>channels_last</code> slowed backward <b>5×</b> and thermals drifted power <code>72→62 W</code>.</p>
-      <span class="tag warn">Engineering Fixes</span>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== 11 SUMMARY & LIMITATIONS (SCREENSHOT 10) ==================== -->
+<!-- ==================== 10 SUMMARY & LIMITATIONS (SCREENSHOT 10) ==================== -->
 <section class="slide s-light" data-id="summary" data-tx="sweep" data-who="Ahmad Sajid">
   <div class="bgword" style="left:-20px;bottom:-35px">VERDICT</div>
   <div class="hdr z">
     <div class="hdr-left">
       <div class="rise row" style="gap:10px;align-items:center">
-        <span class="tag fill">10 · Final Scorecard &amp; Validity</span>
+        <span class="tag fill">09 · Final Scorecard &amp; Validity</span>
         <span class="tag">Every Claim Tested Honestly</span>
       </div>
       <h2 class="hx h2 rise" style="--d:.08s"><span class="lime">Summary</span> &amp; honest limitations.</h2>
@@ -854,13 +805,13 @@ body.nogl .nogl-hide{display:none!important}
   </div>
 </section>
 
-<!-- ==================== 12 THANK YOU / Q&A (3D ARCH HERO) ==================== -->
+<!-- ==================== 11 THANK YOU / Q&A (3D ARCH HERO) ==================== -->
 <section class="slide s-dark s-thanks-slide" id="s-thanks" data-id="thanks" data-tx="torn" data-who="Group 5">
   <div class="bgword" style="left:-20px;top:30px">DEFENSE</div>
   <div class="hero3d nogl-hide" id="h2Box" role="img" aria-label="3D exploded 10-layer frozen and active neural network"></div>
 
   <div class="row z" style="justify-content:space-between;align-items:center">
-    <span class="tag fill rise">11 · Takeaway &amp; Q&amp;A</span>
+    <span class="tag fill rise">10 · Takeaway &amp; Q&amp;A</span>
     <button class="pill nogl-hide rise" style="--d:.1s" id="h2Play"><span class="a"><span class="chev">»</span><span>Explode</span></span><span class="b">3D LAYERS</span></button>
   </div>
 
@@ -880,8 +831,7 @@ body.nogl .nogl-hide{display:none!important}
       <button class="qa-btn" data-go="6">EcoFrog (λ_E)</button>
       <button class="qa-btn" data-go="7">Sharing MAE</button>
       <button class="qa-btn" data-go="8">Schedule ±1.6%</button>
-      <button class="qa-btn" data-go="9">Code Audit</button>
-      <button class="qa-btn" data-go="10">Scorecard</button>
+      <button class="qa-btn" data-go="9">Scorecard</button>
     </div>
   </div>
 
@@ -915,7 +865,7 @@ body.nogl .nogl-hide{display:none!important}
 <div id="notes" hidden><h5 id="n_who"></h5><p id="n_txt"></p></div>
 <div id="nav">
   <button id="nb_prev" aria-label="Previous slide">‹</button>
-  <button class="wide" id="nb_cnt" aria-label="Toggle speaker notes">01 / 12 · NOTES</button>
+  <button class="wide" id="nb_cnt" aria-label="Toggle speaker notes">01 / 11 · NOTES</button>
   <button class="wide" id="nb_auto" aria-label="Toggle auto-advance">AUTO</button>
   <button id="nb_next" aria-label="Next slide">›</button>
 </div>
@@ -945,7 +895,6 @@ const NOTES={
   ecofrog:"Now Ahmad covers Novelty 1: EcoFrog. We subtract lambda_E times normalized excess energy from IceShare's utility using a linear A800 power curve scaled from our laptop's 19% idle power ratio. Click through the lambda buttons or look at Figure 4 and Table IV. At load 1×, lambda_E = 0.1 to 0.3 is a genuine free win: it cuts cluster energy by 2.9 to 3.7% while actually reducing average JCT by 1.1 to 1.9% because it discourages wasteful scale-out with diminishing returns. Beyond lambda_E = 1, savings reach 5.6% but JCT degrades by 18 to 19%. At saturated load 2×, there is no spare capacity so energy savings top out at 1.6%.",
   slowdown:"Now Hamza covers Novelty 2: replacing IceFrog's flat 0.9 GPU-sharing slowdown guess. We co-ran 30 pairs of ResNet-18 and MobileNetV2 on our RTX 4050. Enforcing a 90% window-overlap check caught and removed 9 unsynchronized runs—leaving 21 rock-solid pairs. Look at our real scatter points: shared jobs kept 0.40 to 0.80 of their solo speed, never 0.9, and the partner's solo utilization dominates. As shown in Figure 5 and Table V, grouped 5-fold cross-validation error drops 11× with a 7-feature linear model (0.034 MAE) and 15× with a Random Forest (0.026 MAE) compared to the paper's 0.9 constant (0.381 MAE).",
   schedule:"But does predicting sharing slowdown 15× more accurately actually improve cluster JCT? We wired our measured slowdown into the 48-GPU simulator as ground truth, fixed the partner-lookup bug, and compared a scheduler believing 0.9 against one believing our learned predictor across loads 1×, 2×, and 4×. The result is an honest negative finding: average JCT changed by at most ±1.6%. Does that mean sharing doesn't matter? No—turning sharing off altogether slowed load-4× jobs by 6.7%. What it proves is that IceFrog's ≤55% utilization filter already selects the right pairs to co-locate, so exact slowdown magnitude barely shifts the schedule.",
-  code:"Ahmad here for our code audit. Inspecting the released Zenodo simulator revealed five concrete gaps versus the paper: first, the ILP minimizes Pollux-style sum of inverse IceShare instead of Eq. 18's max-min objective; second, the code writes psi as 1 minus F/A rather than A/(F+A), so we implemented both behind a flag; third, sharing uses a hard ≤55% rule and a custom linear decay rather than constant 0.9; fourth, a partner-lookup bug compared a job's allocation with itself, which our --fix_partner flag corrects; and fifth, NumPy 2 broke deprecated aliases and a FreezeOut profile file was missing.",
   summary:"Table VI summarizes all six project outcomes honestly. Four claims are clearly confirmed: 2.74× step speedup, 48-GPU cluster ranking, 3–4% EcoFrog energy savings at load 1×, and 11–15× lower sharing prediction error. One is partial: 1.09× time-to-accuracy on short CIFAR-10 runs. And one is a valuable negative result: ±1.6% JCT change from the learned sharing predictor. On the right we state our limits clearly: one consumer GPU with two seeds, a linear uncalibrated A800 power model, and two CNNs for the sharing regression.",
   thanks:"To wrap up in four lines: IceFrog's cluster scheduler reproduces; freezing early does not; energy is a free win when GPUs are spare; and IceFrog's sharing choices hold up under real measured slowdown. You can click any button here to jump straight to a result figure during Q&A, and click any figure to zoom it full-screen. Thank you—we're ready for your questions!"
 };
@@ -1241,14 +1190,6 @@ function loop(now){
     if(!auto)return;t+=dt;const p=Math.min(2,Math.floor(t/2.6));if(p!==ph){ph=p;render();}if(p===2&&t>7.8)auto=false;
   }};
   ph=2;render();
-})();
-
-/* ==================== SLIDE 10: CODE AUDIT AUTO-SPOTLIGHT ==================== */
-(()=>{
-  const cards=[...$('aud_grid').querySelectorAll('.aud')];let idx=0,t=0,auto=false;
-  function set(k){idx=k;cards.forEach((c,i)=>c.classList.toggle('act',i===k));}
-  cards.forEach((c,i)=>c.onclick=()=>{auto=false;set(i);});
-  H.code={enter(){t=0;auto=!RM;set(0);},leave(){auto=false;},tick(dt){if(!auto)return;t+=dt;if(t>=2.8){t=0;set((idx+1)%cards.length);}}};
 })();
 
 /* ==================== 3D HEROES (Three.js r128 + GSAP 3) ==================== */
